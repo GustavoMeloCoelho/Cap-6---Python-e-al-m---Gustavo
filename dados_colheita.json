@@ -1,0 +1,16 @@
+[
+    {
+        "fazenda": "Fazenda do seu Zé",
+        "producao_estimada": 5000.0,
+        "producao_real": 1448.0,
+        "perda_em_toneladas": 3552.0,
+        "percentual_de_perda": 71.04
+    },
+    {
+        "fazenda": "Fazenda montes claros",
+        "producao_estimada": 595959.0,
+        "producao_real": 7474845.0,
+        "perda_em_toneladas": -6878886.0,
+        "percentual_de_perda": -1154.25
+    }
+]
